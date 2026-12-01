@@ -1,0 +1,12 @@
+
+/* Remove item photo boxes and controls from menu and admin. */
+.card.product-card .product-photo{display:none!important}
+.card.product-card .product-copy{grid-column:1/-1!important}
+.stock-line.row .admin-image-tools,.stock-line.row .admin-thumb{display:none!important}
+
+/* Accessible visually-hidden labels and admin-only route. */
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+
+[hidden]{display:none!important}
+
+.menu-skeleton{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:12px}.menu-skeleton span{display:block;min-height:170px;border-radius:15px;background:linear-gradient(90deg,#eee8e6 25%,#f8f5f4 37%,#eee8e6 63%);background-size:400% 100%;animation:bazez-skeleton 1.25s ease-in-out infinite}@keyframes bazez-skeleton{0%{background-position:100% 0}100%{background-position:0 0}}
