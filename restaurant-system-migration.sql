@@ -1,10 +1,7 @@
 -- BAZEZ restaurant order workflow migration
 -- Run once in Supabase SQL Editor after the base schema is installed.
 
-alter table public.menu_items add column if not exists stock integer not null default 20 check (stock >= 0);
-
 alter table public.orders add column if not exists items jsonb not null default '[]'::jsonb;
-alter table public.orders add column if not exists stock_restored_at timestamptz;
 drop policy if exists "customers create orders" on public.orders;
 drop policy if exists "admins update orders" on public.orders;
 revoke insert, update on public.orders from anon, authenticated;
@@ -13,7 +10,7 @@ create or replace function public.place_order(p_order jsonb, p_items jsonb)
 returns jsonb
 language plpgsql
 security definer
-set search_path = public
+set search_path = pg_catalog, public
 as $$
 declare
   v_line jsonb;
@@ -44,8 +41,7 @@ begin
     if v_qty < 1 or v_qty > 50 then raise exception 'كمية الصنف غير صالحة'; end if;
     select * into v_product from public.menu_items where id=(v_line->>'id')::bigint for update;
     if not found or not v_product.visible then raise exception 'أحد الأصناف غير متاح'; end if;
-    if v_product.stock < v_qty then raise exception 'المخزون لا يكفي للصنف: %', v_product.name; end if;
-    select (opt->>'price')::numeric into v_price
+select (opt->>'price')::numeric into v_price
       from jsonb_array_elements(v_product.options) opt
       where opt->>'label'=v_label and coalesce(opt->>'price','') <> ''
       limit 1;
@@ -58,8 +54,7 @@ begin
       'product_id',v_product.id,'category',v_category,'name',v_product.name,'option',v_label,
       'qty',v_qty,'unit_price',v_price,'line_total',v_price*v_qty
     ));
-    update public.menu_items set stock=stock-v_qty, updated_at=now() where id=v_product.id;
-  end loop;
+end loop;
 
   insert into public.orders(code,customer,phone,branch,order_type,payment,address,summary,total,status,items)
   values(p_order->>'code',trim(p_order->>'customer'),trim(p_order->>'phone'),
@@ -79,11 +74,10 @@ create or replace function public.set_order_status(p_order_id uuid, p_status tex
 returns jsonb
 language plpgsql
 security definer
-set search_path = public
+set search_path = pg_catalog, public
 as $$
 declare
   v_order public.orders%rowtype;
-  v_line jsonb;
   v_allowed boolean := false;
 begin
   if not public.is_bazez_admin() then raise exception 'غير مصرح بتغيير الطلب'; end if;
@@ -99,15 +93,7 @@ begin
     or (v_order.status='خرج للتوصيل' and p_status='مكتمل');
   if not v_allowed then raise exception 'لا يمكن نقل الطلب من % إلى %',v_order.status,p_status; end if;
 
-  if p_status='مرفوض' and v_order.stock_restored_at is null then
-    for v_line in select value from jsonb_array_elements(coalesce(v_order.items,'[]'::jsonb)) loop
-      update public.menu_items set stock=stock+(v_line->>'qty')::integer, updated_at=now()
-        where id=(v_line->>'product_id')::bigint;
-    end loop;
-    update public.orders set status=p_status,stock_restored_at=now() where id=p_order_id returning * into v_order;
-  else
-    update public.orders set status=p_status where id=p_order_id returning * into v_order;
-  end if;
+  update public.orders set status=p_status where id=p_order_id returning * into v_order;
   return jsonb_build_object('id',v_order.id,'code',v_order.code,'status',v_order.status);
 end;
 $$;
@@ -118,7 +104,7 @@ create or replace function public.track_order_by_code(p_code text)
 returns table(code text, branch text, order_type text, summary text, total numeric, status text, created_at timestamptz)
 language sql
 security definer
-set search_path = public
+set search_path = pg_catalog, public
 as $$
   select o.code,o.branch,o.order_type,o.summary,o.total,o.status,o.created_at
   from public.orders o where upper(o.code)=upper(trim(p_code)) limit 1;
@@ -140,3 +126,8 @@ end $$;
 -- on conflict(user_id) do nothing;
 
 
+
+
+-- Remove legacy stock columns after stock-free order functions are installed.
+alter table public.menu_items drop column if exists stock;
+alter table public.orders drop column if exists stock_restored_at;
