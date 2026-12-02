@@ -2,7 +2,7 @@
 /* Remove item photo boxes and controls from menu and admin. */
 .card.product-card .product-photo{display:none!important}
 .card.product-card .product-copy{grid-column:1/-1!important}
-.stock-line.row .admin-image-tools,.stock-line.row .admin-thumb{display:none!important}
+.menu-item-admin .admin-image-tools,.menu-item-admin .admin-thumb{display:none!important}
 
 /* Accessible visually-hidden labels and admin-only route. */
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
