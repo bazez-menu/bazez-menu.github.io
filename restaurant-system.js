@@ -24,8 +24,6 @@
 
   document.querySelector('#loginBox .muted')?.remove();
 
-  // The restaurant prepares every order after it arrives, so the client must
-  // not reject a visible item because of a stored stock count.
   window.addCart = function (id, label) {
     const item = items.find(entry => entry.id === id);
     const option = item?.options.find(entry => entry.label === label);
@@ -54,26 +52,26 @@
     const panel = document.getElementById('adminPanel');
     if (panel && !document.getElementById('ordersAdmin')) {
       const nav = panel.querySelector('.tabs');
-      const inventory = document.getElementById('inventory');
+      const menuManagement = document.getElementById('menuManagement');
       const ordersView = document.createElement('div');
       ordersView.id = 'ordersAdmin'; ordersView.className = 'hidden';
       ordersView.innerHTML = '<div class="section-title"><h3>إدارة الطلبات</h3><button class="soft" id="refreshOrders" type="button">تحديث</button></div><div id="adminOrdersList" class="card" aria-live="polite"></div>';
       const kitchenView = document.createElement('div');
       kitchenView.id = 'kitchenAdmin'; kitchenView.className = 'hidden';
       kitchenView.innerHTML = '<h3>شاشة المطبخ — الطلبات الجديدة وقيد التحضير</h3><div id="kitchenOrdersList" class="card" aria-live="polite"></div>';
-      if (inventory) { panel.insertBefore(ordersView, inventory); panel.insertBefore(kitchenView, inventory); }
+      if (menuManagement) { panel.insertBefore(ordersView, menuManagement); panel.insertBefore(kitchenView, menuManagement); }
       if (nav) {
         nav.classList.add('admin-tabs');
         [['ordersAdmin','الطلبات'],['kitchenAdmin','المطبخ']].forEach(([id,label]) => {
           const button=document.createElement('button'); button.className='btn'; button.dataset.admin=id; button.textContent=label; nav.insertBefore(button,nav.firstChild);
           button.onclick=()=>{
             nav.querySelectorAll('[data-admin]').forEach(x=>x.classList.toggle('active',x===button));
-            ['ordersAdmin','kitchenAdmin','inventory','settings'].forEach(view=>{const el=document.getElementById(view);if(el)el.classList.toggle('hidden',view!==id)});
+            ['ordersAdmin','kitchenAdmin','menuManagement','settings'].forEach(view=>{const el=document.getElementById(view);if(el)el.classList.toggle('hidden',view!==id)});
           };
         });
-        nav.querySelector('[data-admin=inventory]')?.classList.add('active');
+        nav.querySelector('[data-admin=menuManagement]')?.classList.add('active');
         nav.querySelector('[data-admin=ordersAdmin]')?.classList.remove('active');
-        nav.querySelectorAll('[data-admin]').forEach(button=>button.onclick=()=>{nav.querySelectorAll('[data-admin]').forEach(x=>x.classList.toggle('active',x===button));document.getElementById('adminOverview')?.classList.add('hidden');['ordersAdmin','kitchenAdmin','inventory','settings'].forEach(view=>{const el=document.getElementById(view);if(el)el.classList.toggle('hidden',view!==button.dataset.admin)});});
+        nav.querySelectorAll('[data-admin]').forEach(button=>button.onclick=()=>{nav.querySelectorAll('[data-admin]').forEach(x=>x.classList.toggle('active',x===button));document.getElementById('adminOverview')?.classList.add('hidden');['ordersAdmin','kitchenAdmin','menuManagement','settings'].forEach(view=>{const el=document.getElementById(view);if(el)el.classList.toggle('hidden',view!==button.dataset.admin)});});
       }
       const refresh=document.getElementById('refreshOrders'); if(refresh)refresh.onclick=()=>renderAdmin();
     }
