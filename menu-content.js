@@ -168,7 +168,7 @@ const MENU_ADDITIONS = [
   { id: 166, cat: 'بيتزا شرقي', name: 'بيتزا فراخ شرقي', ingredients: 'فراخ.', startPrice: 105, options: [{ label: 'S', price: 105 }, { label: 'M', price: 150 }, { label: 'L', price: 215 }] },
   { id: 167, cat: 'فطير حادق', name: 'فطيرة كيري سجق', ingredients: 'سجق مع جبنة كيري.', startPrice: 170, options: [{ label: 'M', price: 170 }, { label: 'L', price: 250 }] },
   { id: 168, cat: 'الطاسات', name: 'برجر طاسة', ingredients: 'برجر + ميكس جبن.' },
-].map(item => ({ visible: true, stock: 10, startPrice: 100, options: [{ label: 'عادي', price: 100 }], ...item }));
+].map(item => ({ visible: true, startPrice: 100, options: [{ label: 'عادي', price: 100 }], ...item }));
 
 const MENU_OPTION_FIXES = {
   'السندوتشات|شاورما لحمة': [{ label: 'فينو', price: 55 }, { label: 'فرنساوي', price: 80 }, { label: 'سوري', price: 100 }],
