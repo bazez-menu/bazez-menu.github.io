@@ -11,7 +11,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 30,
     "ingredients": "موتزاريلا + تركي + شيدر + رومي"
   },
   {
@@ -26,7 +25,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 30,
     "ingredients": "استربس + كريسبي + شاورما"
   },
   {
@@ -41,7 +39,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "لحمة + سوسيس + كفتة + سجق"
   },
   {
@@ -56,7 +53,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "زنجر + شيدر بانيه"
   },
   {
@@ -71,7 +67,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "سوسيس + استربس"
   },
   {
@@ -86,7 +81,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 20,
     "ingredients": "ميكس فراخ + ميكس لحوم"
   },
   {
@@ -101,7 +95,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "شيش + استربس"
   },
   {
@@ -116,7 +109,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 20,
     "ingredients": "ميكس فراخ + ميكس لحوم"
   },
   {
@@ -131,7 +123,6 @@ const initialItems=[
         "label": "السعر يحدد"
       }
     ],
-    "stock": 20,
     "ingredients": "ميكس فراخ + ميكس لحوم"
   },
   {
@@ -146,7 +137,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "سوسيس + بطاطس + كريسبي"
   },
   {
@@ -161,7 +151,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "كريب بانية مع بطاطس"
   },
   {
@@ -176,7 +165,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 35,
     "ingredients": "كريب بطاطس مقرمشة"
   },
   {
@@ -191,7 +179,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 30,
     "ingredients": "كريب بانية"
   },
   {
@@ -206,7 +193,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "كريب استربس"
   },
   {
@@ -221,7 +207,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "كريب كريسبي"
   },
   {
@@ -236,7 +221,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "كريب شاورما فراخ"
   },
   {
@@ -251,7 +235,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 20,
     "ingredients": "كريب شاورما لحمة"
   },
   {
@@ -266,7 +249,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "كريب سوسيس"
   },
   {
@@ -281,7 +263,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "كريب سجق"
   },
   {
@@ -296,7 +277,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 22,
     "ingredients": "كريب شيش"
   },
   {
@@ -315,7 +295,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 22,
     "ingredients": "سلامي + كريسبي"
   },
   {
@@ -330,7 +309,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 20,
     "ingredients": "كريب فاهيتا فراخ"
   },
   {
@@ -345,7 +323,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "كريب برجر"
   },
   {
@@ -360,7 +337,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "أرز بسمتي + تومية + مخلل + بطاطس + صوصات + الحشو"
   },
   {
@@ -375,7 +351,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 25,
     "ingredients": "أرز بسمتي + تومية + مخلل + بطاطس + صوصات + الحشو"
   },
   {
@@ -390,7 +365,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 22,
     "ingredients": "أرز بسمتي + تومية + مخلل + بطاطس + صوصات + الحشو"
   },
   {
@@ -405,7 +379,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 22,
     "ingredients": "أرز بسمتي + تومية + مخلل + بطاطس + صوصات + الحشو"
   },
   {
@@ -420,7 +393,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 22,
     "ingredients": "أرز بسمتي + تومية + مخلل + بطاطس + صوصات + الحشو"
   },
   {
@@ -435,7 +407,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 20,
     "ingredients": "أرز بسمتي + تومية + مخلل + بطاطس + صوصات + الحشو"
   },
   {
@@ -450,7 +421,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 20,
     "ingredients": "أرز بسمتي + تومية + مخلل + بطاطس + صوصات + الحشو"
   },
   {
@@ -465,7 +435,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 18,
     "ingredients": "أرز بسمتي + تومية + مخلل + بطاطس + صوصات + الحشو"
   },
   {
@@ -480,7 +449,6 @@ const initialItems=[
         "label": "عادي"
       }
     ],
-    "stock": 18,
     "ingredients": "أرز بسمتي + تومية + مخلل + بطاطس + صوصات + الحشو"
   },
   {
@@ -503,7 +471,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 25,
     "ingredients": "برجر شيدر طازج"
   },
   {
@@ -526,7 +493,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 25,
     "ingredients": "برجر فراخ مقرمش"
   },
   {
@@ -549,7 +515,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 20,
     "ingredients": "ميكس فاير برجر"
   },
   {
@@ -572,7 +537,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 20,
     "ingredients": "مشروم مع صوص رانش"
   },
   {
@@ -595,7 +559,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 15,
     "ingredients": "قطعة فراخ + قطعة لحم + تركي مدخن أو سلامي"
   },
   {
@@ -618,7 +581,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 18,
     "ingredients": "برجر كوردن بلو"
   },
   {
@@ -641,7 +603,6 @@ const initialItems=[
         "label": "فينو"
       }
     ],
-    "stock": 40,
     "ingredients": "ساندوتش بطاطس"
   },
   {
@@ -664,7 +625,6 @@ const initialItems=[
         "label": "فينو"
       }
     ],
-    "stock": 35,
     "ingredients": "ساندوتش بانية"
   },
   {
@@ -699,7 +659,6 @@ const initialItems=[
         "label": "فينو"
       }
     ],
-    "stock": 30,
     "ingredients": "ساندوتش استربس"
   },
   {
@@ -722,7 +681,6 @@ const initialItems=[
         "label": "فينو"
       }
     ],
-    "stock": 25,
     "ingredients": "ساندوتش شاورما لحمة"
   },
   {
@@ -745,7 +703,6 @@ const initialItems=[
         "label": "فينو"
       }
     ],
-    "stock": 25,
     "ingredients": "ساندوتش شيش"
   },
   {
@@ -768,7 +725,6 @@ const initialItems=[
         "label": "فينو"
       }
     ],
-    "stock": 30,
     "ingredients": "ساندوتش سوسيس"
   },
   {
@@ -791,7 +747,6 @@ const initialItems=[
         "label": "فينو"
       }
     ],
-    "stock": 25,
     "ingredients": "ساندوتش كفتة"
   },
   {
@@ -814,7 +769,6 @@ const initialItems=[
         "label": "فينو"
       }
     ],
-    "stock": 25,
     "ingredients": "ساندوتش فاهيتا"
   },
   {
@@ -837,7 +791,6 @@ const initialItems=[
         "label": "فينو"
       }
     ],
-    "stock": 25,
     "ingredients": "ساندوتش سجق"
   },
   {
@@ -860,7 +813,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 30,
     "ingredients": "نوتيلا أصلية"
   },
   {
@@ -883,7 +835,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 25,
     "ingredients": "هوهوز + شوكولاتة"
   },
   {
@@ -906,7 +857,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 30,
     "ingredients": "وافل نوتيلا"
   },
   {
@@ -929,7 +879,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 30,
     "ingredients": "وافل وايت شوكليت"
   },
   {
@@ -952,7 +901,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 25,
     "ingredients": "وافل لوتس"
   },
   {
@@ -975,7 +923,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 22,
     "ingredients": "وافل بستاشيو"
   },
   {
@@ -998,7 +945,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 25,
     "ingredients": "كراميل وفراولة"
   },
   {
@@ -1021,7 +967,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 25,
     "ingredients": "تشكيلة صوصات حلوة"
   },
   {
@@ -1044,7 +989,6 @@ const initialItems=[
         "label": "تربل"
       }
     ],
-    "stock": 20,
     "ingredients": "فواكه موسمية + صوصات"
   },
   {
@@ -1067,7 +1011,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 25,
     "ingredients": "صلصة بيتزا إيطالي + موتزاريلا"
   },
   {
@@ -1090,7 +1033,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 22,
     "ingredients": "سجق إسكندراني متبل"
   },
   {
@@ -1113,7 +1055,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 22,
     "ingredients": "سجق بلدي طازج"
   },
   {
@@ -1148,7 +1089,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 20,
     "ingredients": "لحمة مفرومة معصجة"
   },
   {
@@ -1171,7 +1111,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 20,
     "ingredients": "تونة + زيتون + فلفل"
   },
   {
@@ -1194,7 +1133,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 20,
     "ingredients": "بسطرمة أصلية"
   },
   {
@@ -1217,7 +1155,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 15,
     "ingredients": "جمبري طازج + جبن"
   },
   {
@@ -1240,7 +1177,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 18,
     "ingredients": "بسطرمة + سلامي + مشروم"
   },
   {
@@ -1263,7 +1199,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 20,
     "ingredients": "فراخ + صوص رانش"
   },
   {
@@ -1286,7 +1221,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 20,
     "ingredients": "فراخ + صوص باربيكيو"
   },
   {
@@ -1309,7 +1243,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 22,
     "ingredients": "سوسيس مدخن"
   },
   {
@@ -1332,7 +1265,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 20,
     "ingredients": "سلامي إيطالي"
   },
   {
@@ -1355,7 +1287,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 22,
     "ingredients": "مشروم طازج"
   },
   {
@@ -1378,7 +1309,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 20,
     "ingredients": "استربس مقرمش"
   },
   {
@@ -1401,7 +1331,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 25,
     "ingredients": "رومي + موتزاريلا + شيدر + كيري"
   },
   {
@@ -1424,7 +1353,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 18,
     "ingredients": "سجق + لحمة + بسطرمة"
   },
   {
@@ -1447,7 +1375,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 18,
     "ingredients": "استربس + بانية + شاورما"
   },
   {
@@ -1470,7 +1397,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 15,
     "ingredients": "بسطرمة + تركي + ميكس جبن"
   },
   {
@@ -1493,7 +1419,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 15,
     "ingredients": "استربس + ميكس جبن + شيدر"
   },
   {
@@ -1516,7 +1441,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 25,
     "ingredients": "عجينة شرقي + جبنة رومي"
   },
   {
@@ -1539,7 +1463,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 22,
     "ingredients": "سجق إسكندراني شرقي"
   },
   {
@@ -1562,7 +1485,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 22,
     "ingredients": "سجق بلدي شرقي"
   },
   {
@@ -1597,7 +1519,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 20,
     "ingredients": "لحمة مفرومة شرقي"
   },
   {
@@ -1620,7 +1541,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 20,
     "ingredients": "تونة شرقي"
   },
   {
@@ -1643,7 +1563,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 20,
     "ingredients": "بسطرمة شرقي"
   },
   {
@@ -1666,7 +1585,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 22,
     "ingredients": "مشروم شرقي"
   },
   {
@@ -1689,7 +1607,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 22,
     "ingredients": "سوسيس شرقي"
   },
   {
@@ -1712,7 +1629,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 25,
     "ingredients": "تشكيلة أجبان شرقي"
   },
   {
@@ -1735,7 +1651,6 @@ const initialItems=[
         "label": "L"
       }
     ],
-    "stock": 18,
     "ingredients": "تشكيلة لحوم شرقي"
   },
   {
@@ -1758,7 +1673,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 22,
     "ingredients": "جبنة موتزاريلا طازجة"
   },
   {
@@ -1781,7 +1695,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "سجق إسكندراني"
   },
   {
@@ -1804,7 +1717,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "سجق بلدي"
   },
   {
@@ -1827,7 +1739,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "لحمة مفرومة"
   },
   {
@@ -1850,7 +1761,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "فراخ متبلة"
   },
   {
@@ -1873,7 +1783,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "قطع استربس"
   },
   {
@@ -1896,7 +1805,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "سوسيس"
   },
   {
@@ -1919,7 +1827,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 18,
     "ingredients": "تونة"
   },
   {
@@ -1942,7 +1849,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 18,
     "ingredients": "سلامي"
   },
   {
@@ -1965,7 +1871,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 14,
     "ingredients": "جمبري"
   },
   {
@@ -1988,7 +1893,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 18,
     "ingredients": "بسطرمة"
   },
   {
@@ -2011,7 +1915,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 22,
     "ingredients": "ميكس أجبان"
   },
   {
@@ -2034,7 +1937,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 18,
     "ingredients": "ميكس لحوم"
   },
   {
@@ -2069,7 +1971,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 18,
     "ingredients": "ميكس فراخ"
   },
   {
@@ -2092,7 +1993,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 18,
     "ingredients": "كيري + بسطرمة"
   },
   {
@@ -2115,7 +2015,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 16,
     "ingredients": "كيري + سجق + بسطرمة"
   },
   {
@@ -2138,7 +2037,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 16,
     "ingredients": "بسطرمة + تركي + ميكس جبن"
   },
   {
@@ -2161,7 +2059,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 25,
     "ingredients": "فطير حلو بغاشة"
   },
   {
@@ -2184,7 +2081,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 25,
     "ingredients": "فطير كاستر"
   },
   {
@@ -2207,7 +2103,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 22,
     "ingredients": "كنافة وبسبوسة"
   },
   {
@@ -2230,7 +2125,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 22,
     "ingredients": "جوزية حلوة"
   },
   {
@@ -2253,7 +2147,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "فطير إسكندراني حلو"
   },
   {
@@ -2276,7 +2169,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 22,
     "ingredients": "شيكولاتة حلوة"
   },
   {
@@ -2299,7 +2191,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 22,
     "ingredients": "نوتيلا حلوة"
   },
   {
@@ -2322,7 +2213,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "لوتس حلوة"
   },
   {
@@ -2345,7 +2235,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 16,
     "ingredients": "فطير دبي"
   },
   {
@@ -2368,7 +2257,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "فطير مشلتت"
   },
   {
@@ -2391,7 +2279,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 15,
     "ingredients": "أربع أنواع شيكولاتة + فواكة"
   },
   {
@@ -2406,7 +2293,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 25,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2421,7 +2307,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 25,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2436,7 +2321,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 22,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2451,7 +2335,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 20,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2466,7 +2349,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 20,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2485,7 +2367,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 20,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2500,7 +2381,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 20,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2515,7 +2395,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 18,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2530,7 +2409,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 20,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2545,7 +2423,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 18,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2560,7 +2437,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 18,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2575,7 +2451,6 @@ const initialItems=[
         "label": "ميكس جبن"
       }
     ],
-    "stock": 18,
     "ingredients": "ميكس جبن"
   },
   {
@@ -2598,7 +2473,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 25,
     "ingredients": "مكرونة خضروات طازجة"
   },
   {
@@ -2621,7 +2495,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 22,
     "ingredients": "مكرونة مشروم"
   },
   {
@@ -2644,7 +2517,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 22,
     "ingredients": "مكرونة نجرسكو"
   },
   {
@@ -2667,7 +2539,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "مكرونة سجق بلدي"
   },
   {
@@ -2690,7 +2561,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "مكرونة سوسيس"
   },
   {
@@ -2713,7 +2583,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 14,
     "ingredients": "مكرونة جمبري"
   },
   {
@@ -2736,7 +2605,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "مكرونة استربس"
   },
   {
@@ -2759,7 +2627,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "مكرونة كريسبي"
   },
   {
@@ -2782,7 +2649,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 20,
     "ingredients": "مكرونة تركي"
   },
   {
@@ -2797,7 +2663,6 @@ const initialItems=[
         "label": "صاروخ"
       }
     ],
-    "stock": 20,
     "ingredients": "صاروخ محشو استربس"
   },
   {
@@ -2812,7 +2677,6 @@ const initialItems=[
         "label": "صاروخ"
       }
     ],
-    "stock": 20,
     "ingredients": "صاروخ محشو شاورما فراخ"
   },
   {
@@ -2827,7 +2691,6 @@ const initialItems=[
         "label": "صاروخ"
       }
     ],
-    "stock": 18,
     "ingredients": "صاروخ محشو شاورما لحمة"
   },
   {
@@ -2842,7 +2705,6 @@ const initialItems=[
         "label": "صاروخ"
       }
     ],
-    "stock": 22,
     "ingredients": "صاروخ ميكس جبن"
   },
   {
@@ -2857,7 +2719,6 @@ const initialItems=[
         "label": "صاروخ"
       }
     ],
-    "stock": 18,
     "ingredients": "صاروخ كيري سجق"
   },
   {
@@ -2872,7 +2733,6 @@ const initialItems=[
         "label": "صاروخ"
       }
     ],
-    "stock": 18,
     "ingredients": "صاروخ كيري بسطرمة"
   },
   {
@@ -2887,7 +2747,6 @@ const initialItems=[
         "label": "صاروخ"
       }
     ],
-    "stock": 16,
     "ingredients": "صاروخ باظظ الخاص"
   },
   {
@@ -2910,7 +2769,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 40,
     "ingredients": "إضافة جبنة موتزاريلا"
   },
   {
@@ -2933,7 +2791,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 40,
     "ingredients": "إضافة شيدر"
   },
   {
@@ -2956,7 +2813,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 40,
     "ingredients": "إضافة كيري"
   },
   {
@@ -2979,7 +2835,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 40,
     "ingredients": "إضافة رومي"
   },
   {
@@ -3002,7 +2857,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 35,
     "ingredients": "إضافة ميكس جبن"
   },
   {
@@ -3025,7 +2879,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 30,
     "ingredients": "إضافة لحوم"
   },
   {
@@ -3048,7 +2901,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 30,
     "ingredients": "إضافة فراخ"
   },
   {
@@ -3071,7 +2923,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 30,
     "ingredients": "إضافة بانية"
   },
   {
@@ -3094,7 +2945,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 45,
     "ingredients": "إضافة بطاطس"
   },
   {
@@ -3117,7 +2967,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 30,
     "ingredients": "إضافة تركي"
   },
   {
@@ -3140,7 +2989,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 30,
     "ingredients": "حشو أطراف بيتزا/فطير"
   },
   {
@@ -3163,7 +3011,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 35,
     "ingredients": "باكت بطاطس مقرمشة"
   },
   {
@@ -3186,7 +3033,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 35,
     "ingredients": "بطاطس بصوص الشيدر"
   },
   {
@@ -3209,7 +3055,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 25,
     "ingredients": "بطاطس شيدر + استربس"
   },
   {
@@ -3232,7 +3077,6 @@ const initialItems=[
         "label": "عائلي"
       }
     ],
-    "stock": 25,
     "ingredients": "بطاطس مع هالبينو"
   }
 ]
@@ -3241,9 +3085,9 @@ const initialItems=[
 const SUPABASE_URL='https://ukelbgurxmxooawzmxyc.supabase.co';
 const SUPABASE_KEY='sb_publishable_WysMmxhUPT1YkBecFtRBIw_Edha-4Ik';
 const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
-let selectedAdminItemId=null;let items=[],cart=[],orders=[],cfg={wa:'201105712868',low:10,walletNumber:'',b1:'الفرنواني',p1:'01105712868',b2:'كوبري بيجام',p2:'01042011051'},category='الكل',logged=false,orderChannel=null;
+let selectedAdminItemId=null;let items=[],cart=[],orders=[],cfg={wa:'201105712868',walletNumber:'',b1:'الفرنواني',p1:'01105712868',b2:'كوبري بيجام',p2:'01042011051'},category='الكل',logged=false,orderChannel=null;
 const $=id=>document.getElementById(id);function normalizeWhatsapp(v){let n=String(v||'').replace(/\D/g,'');if(n.startsWith('00'))n=n.slice(2);if(n.startsWith('0'))n='20'+n.slice(1);else if(n.length===10&&n.startsWith('1'))n='20'+n;return n}function toast(s){$('toast').textContent=s;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1800)}function esc(s){let d=document.createElement('div');d.textContent=String(s??'');return d.innerHTML}
-function fromRow(r){return enrichMenuItem({id:r.id,cat:r.category,name:r.name,startPrice:r.start_price,ingredients:r.ingredients,imageUrl:r.image_url||"",imageVisible:r.image_visible!==false,stock:r.stock,visible:r.visible,options:r.options||[]})}function toRow(x){return{id:x.id,category:x.cat,name:x.name,start_price:x.startPrice,ingredients:x.ingredients||'',stock:x.stock,visible:x.visible!==false,options:x.options||[]}}
+function fromRow(r){return enrichMenuItem({id:r.id,cat:r.category,name:r.name,startPrice:r.start_price,ingredients:r.ingredients,imageUrl:r.image_url||"",imageVisible:r.image_visible!==false,visible:r.visible,options:r.options||[]})}function toRow(x){return{id:x.id,category:x.cat,name:x.name,start_price:x.startPrice,ingredients:x.ingredients||'',visible:x.visible!==false,options:x.options||[]}}
 async function loadItems(){let{data,error}=await db.from('menu_items').select('*').order('id');if(error){toast('تعذر تحميل المنيو: شغّل ملف إعداد قاعدة البيانات');console.error(error);items=completeMenu(initialItems.map(enrichMenuItem))}else items=completeMenu((data||[]).map(fromRow));categories();renderMenu()}
 async function loadSettings(){let{data}=await db.from('shop_settings').select('data').eq('id',1).maybeSingle();if(data?.data)cfg={...cfg,...data.data};$('walletNumber').value=cfg.walletNumber||'';updateWalletTransferNotice();if(['الفرزواني','الفرنوائي'].includes(String(cfg.b1||'').trim()))cfg.b1='الفرنواني';$('branch').innerHTML=`<option>${esc(cfg.b1)}</option><option>${esc(cfg.b2)}</option>`}
 const adminMode=new URLSearchParams(location.search).get('admin')==='1';const adminTab=$('adminTab');if(adminTab&&adminMode){adminTab.hidden=false;document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));$('admin').classList.remove('hidden');document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===adminTab));}
@@ -3255,22 +3099,22 @@ function menuImageHtml(x){if(x.imageVisible===false)return "";if(x.imageUrl)retu
 async function resizeMenuPhoto(file){if(typeof createImageBitmap!=="function")throw new Error("صيغة الصورة غير مدعومة");const bitmap=await createImageBitmap(file),canvas=document.createElement("canvas"),size=1000;canvas.width=size;canvas.height=size;const ctx=canvas.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,size,size);const scale=Math.min(size/bitmap.width,size/bitmap.height),w=Math.round(bitmap.width*scale),h=Math.round(bitmap.height*scale);ctx.drawImage(bitmap,Math.round((size-w)/2),Math.round((size-h)/2),w,h);bitmap.close?.();const toBlob=q=>new Promise(resolve=>canvas.toBlob(resolve,"image/webp",q));let blob=await toBlob(.86);if(blob&&blob.size>3900000)blob=await toBlob(.7);if(!blob||blob.size>4194304)throw new Error("حجم الصورة بعد التجهيز أكبر من الحد المسموح");return blob}
 window.uploadMenuImage=async function(id,input){const file=input.files?.[0];if(!file)return;if(!file.type.startsWith("image/")){toast("اختار ملف صورة");input.value="";return}if(file.size>15*1024*1024){toast("الصورة كبيرة؛ اختار صورة أصغر من 15 ميجا");input.value="";return}try{const blob=await resizeMenuPhoto(file),path=`${id}/${crypto.randomUUID()}.webp`,{error:uploadError}=await db.storage.from("bazez-menu-images").upload(path,blob,{contentType:"image/webp",cacheControl:"31536000",upsert:false});if(uploadError){console.error(uploadError);toast("تعذر رفع الصورة. تأكد من إعداد مساحة الصور في Supabase.");return}const{data}=db.storage.from("bazez-menu-images").getPublicUrl(path),{error:updateError}=await db.from("menu_items").update({image_url:data.publicUrl,image_visible:true}).eq("id",id);if(updateError){console.error(updateError);toast("الصورة اترفعت لكن لم تتربط بالصنف؛ طبّق إعداد الصور في Supabase.");return}const item=items.find(x=>x.id===id);if(item){item.imageUrl=data.publicUrl;item.imageVisible=true}renderMenu();await renderAdmin();toast("تم تحديث صورة الصنف")}catch(error){console.error(error);toast(error.message||"تعذر تجهيز الصورة؛ جرّب JPG أو PNG أو WebP")}finally{input.value=""}}
 window.toggleMenuImage=async function(id){const item=items.find(x=>x.id===id);if(!item)return;const next=item.imageVisible===false,{error}=await db.from("menu_items").update({image_visible:next}).eq("id",id);if(error){console.error(error);toast("تعذر حفظ حالة الصورة. طبّق إعداد الصور في Supabase أولاً.");return}item.imageVisible=next;renderMenu();await renderAdmin()}
-function renderMenu(){let q=$('search').value.trim().toLowerCase(),list=items.filter(x=>(category==='الكل'||x.cat===category)&&(!q||`${x.name} ${x.cat}`.toLowerCase().includes(q)));$('catTitle').textContent=category;$('catCount').textContent=`${list.length} صنف`;$('menuList').innerHTML=list.map(x=>`<article class="card product-card${x.imageVisible===false?' no-photo':''}">${menuImageHtml(x)}<div class="product-copy"><h3>${esc(x.name)}</h3>${menuDescription(x)?`<div class="muted">${esc(menuDescription(x))}</div>`:""}<div class="options">${(x.options||[]).slice(0,3).map(o=>`<button class="option" ${x.stock<=0||o.price==null?'disabled':''} onclick="addCart(${x.id},'${esc(o.label)}')">${esc(o.label)}${o.priceVisible===false?'':` · ${o.price==null?'السعر يحدد':o.price+' ج.م'}`}</button>`).join('')}</div></div></article>`).join('')||'<p>لا توجد أصناف مطابقة.</p>';const banners={'الكل':'images/promo-09.jpg','ميكس كريب':'images/category-mix-crepe.jpg','وافل':'images/category-waffle.jpg','الوجبات':'images/category-meals.jpg','السندوتشات':'images/category-sandwiches.jpg','الطاسات':'images/category-pans.jpg','بيتزا إيطالي':'images/category-italian-pizza.jpg','كريبات':'images/category-regular-crepes.jpg','بيتزا شرقي':'images/category-eastern-pizza.jpg','مكرونات':'images/category-pasta.jpg','برجر':'images/category-burgers.jpg','الصاروخ':'images/category-rocket.jpg','الفطير الحلو':'images/category-sweet-feteer.jpg','فطير حادق':'images/category-savory-feteer.jpg'},banner=banners[category],img=$('categoryBanner');if(banner){img.src=banner;img.alt=`عرض قسم ${category}`}else{img.removeAttribute('src');img.alt=''}img.classList.toggle('hidden',!banner);$('categoryHeading').classList.toggle('has-banner',!!banner)}
-function addCart(id,label){let x=items.find(i=>i.id===id),o=x?.options.find(a=>a.label===label);if(!x||!o||x.stock<1)return toast('الصنف غير متاح');let c=cart.find(a=>a.id===id&&a.label===label);c?c.qty++:cart.push({id,label,qty:1,price:Number(o.price)});renderCart();toast('أضيف للسلة')}
+function renderMenu(){let q=$('search').value.trim().toLowerCase(),list=items.filter(x=>(category==='الكل'||x.cat===category)&&(!q||`${x.name} ${x.cat}`.toLowerCase().includes(q)));$('catTitle').textContent=category;$('catCount').textContent=`${list.length} صنف`;$('menuList').innerHTML=list.map(x=>`<article class="card product-card${x.imageVisible===false?' no-photo':''}">${menuImageHtml(x)}<div class="product-copy"><h3>${esc(x.name)}</h3>${menuDescription(x)?`<div class="muted">${esc(menuDescription(x))}</div>`:""}<div class="options">${(x.options||[]).slice(0,3).map(o=>`<button class="option" ${o.price==null?'disabled':''} onclick="addCart(${x.id},'${esc(o.label)}')">${esc(o.label)}${o.priceVisible===false?'':` · ${o.price==null?'السعر يحدد':o.price+' ج.م'}`}</button>`).join('')}</div></div></article>`).join('')||'<p>لا توجد أصناف مطابقة.</p>';const banners={'الكل':'images/promo-09.jpg','ميكس كريب':'images/category-mix-crepe.jpg','وافل':'images/category-waffle.jpg','الوجبات':'images/category-meals.jpg','السندوتشات':'images/category-sandwiches.jpg','الطاسات':'images/category-pans.jpg','بيتزا إيطالي':'images/category-italian-pizza.jpg','كريبات':'images/category-regular-crepes.jpg','بيتزا شرقي':'images/category-eastern-pizza.jpg','مكرونات':'images/category-pasta.jpg','برجر':'images/category-burgers.jpg','الصاروخ':'images/category-rocket.jpg','الفطير الحلو':'images/category-sweet-feteer.jpg','فطير حادق':'images/category-savory-feteer.jpg'},banner=banners[category],img=$('categoryBanner');if(banner){img.src=banner;img.alt=`عرض قسم ${category}`}else{img.removeAttribute('src');img.alt=''}img.classList.toggle('hidden',!banner);$('categoryHeading').classList.toggle('has-banner',!!banner)}
+function addCart(id,label){let x=items.find(i=>i.id===id),o=x?.options.find(a=>a.label===label);if(!x||!o||o.price==null)return toast('الصنف غير متاح');let c=cart.find(a=>a.id===id&&a.label===label);c?c.qty++:cart.push({id,label,qty:1,price:Number(o.price)});renderCart();toast('أضيف للسلة')}
 function renderCart(){$('cartCount').textContent=cart.reduce((s,a)=>s+a.qty,0);$('cartLines').innerHTML=cart.map((a,n)=>`<div class="cart-line row"><span>${esc(items.find(i=>i.id===a.id)?.name)} (${esc(a.label)}) × ${a.qty}</span><span>${a.price*a.qty} ج.م <button class="soft" onclick="cart.splice(${n},1);renderCart()">حذف</button></span></div>`).join('')||'<p class="muted">السلة فارغة.</p>';$('cartTotal').textContent='الإجمالي: '+cart.reduce((s,a)=>s+a.price*a.qty,0)+' ج.م'}
 async function renderOrders(){let local=JSON.parse(sessionStorage.getItem('bz-orders')||'[]');$('ordersList').innerHTML=local.map(o=>`<div class="order"><b>${esc(o.code)} — ${esc(o.status)}</b><div class="muted">${esc(o.customer)} • ${esc(o.phone)} • ${esc(o.branch)}</div><div>${esc(o.summary)} — ${o.total} ج.م</div></div>`).join('')||'<p class="muted">لا توجد طلبات مسجلة في هذه الجلسة.</p>'}
 function showOrderNotification(order){const code=order.code||'طلب جديد',customer=order.customer||'عميل',total=order.total??'',details=typeof window.orderDetailsText==='function'?window.orderDetailsText(order):(order.summary||'');const body=customer+' • '+total+' ج.م • '+code+(details?'\\n'+details:'');toast('طلب جديد: '+code+' — '+customer+(details?' • '+details:''));if('Notification'in window&&Notification.permission==='granted'){try{const n=new Notification('طلب جديد من BAZEZ',{body,tag:'order-'+(order.id||code)});n.onclick=()=>{window.focus();document.querySelector('[data-tab=admin]').click();n.close()}}catch(e){console.warn('Browser notification unavailable',e)}}renderAdmin()}
 function subscribeOrderNotifications(){if(!logged||orderChannel)return;orderChannel=db.channel('bazez-admin-orders').on('postgres_changes',{event:'INSERT',schema:'public',table:'orders'},payload=>showOrderNotification(payload.new||{})).subscribe(status=>{const el=$('notificationStatus');if(!el)return;if(status==='SUBSCRIBED')el.textContent='متصل: سيظهر تنبيه عند وصول طلب جديد ما دامت صفحة الإدارة مفتوحة.';else if(status==='CHANNEL_ERROR'||status==='TIMED_OUT')el.textContent='تعذر الاتصال بتنبيهات الطلبات. تأكد من تفعيل Realtime لجدول orders في Supabase.'})}
 
-async function renderAdmin(){if(!logged)return;$('loginBox').classList.add('hidden');$('adminPanel').classList.remove('hidden');let{data:all}=await db.from('menu_items').select('*').order('id');if(all)items=completeMenu(all.map(fromRow));let{data:os}=await db.from('orders').select('*').order('created_at',{ascending:false}).limit(100);orders=os||[];$('statItems').textContent=items.length;$('statOrders').textContent=orders.length;let q=$('adminSearch').value.toLowerCase();$('clearAdminItemFilter').classList.toggle('hidden',selectedAdminItemId===null);$('inventoryList').innerHTML=items.filter(i=>(selectedAdminItemId===null||i.id===selectedAdminItemId)&&i.name.toLowerCase().includes(q)).map(i=>`<div class="stock-line row"><div><button class="admin-item-title" type="button" onclick="showOnlyAdminItem(${i.id})">${esc(i.name)}</button><div class="muted">${esc(i.cat)} • ${i.visible?'ظاهر':'مخفي'}</div>${(!i.options||!i.options.length||i.options.every(o=>o.price==null))?`<div class="admin-base-price"><label for="basePrice${i.id}">سعر الصنف (ج.م)</label><input id="basePrice${i.id}" type="number" min="0" step="0.01" inputmode="decimal" value="${i.startPrice??''}" placeholder="أدخل السعر"><button class="soft" type="button" onclick="saveBasePrice(${i.id})">حفظ السعر</button></div>`:``}<div class="admin-image-tools">${i.imageUrl?`<img class="admin-thumb" src="${escAttr(i.imageUrl)}" alt="${escAttr(i.name)}">`:`<div class="admin-thumb" aria-hidden="true"></div>`}<button class="soft" type="button" onclick="document.getElementById('menuPhoto${i.id}').click()">اختيار/تغيير صورة</button><input id="menuPhoto${i.id}" type="file" accept="image/*" onchange="uploadMenuImage(${i.id},this)"/><button class="soft" type="button" onclick="toggleMenuImage(${i.id})">${i.imageVisible?'إخفاء الصورة':'إظهار الصورة'}</button></div><div class="admin-option-prices"><div class="muted" style="grid-column:1/-1;font-weight:bold">${i.options&&i.options.some(o=>o.price!=null)?'تعديل أسعار الصنف':'أضف سعر الصنف (ج.م)'}</div>${(i.options&&i.options.length?i.options:[{label:'عادي',price:null,priceVisible:true}]).map((o,n)=>`<div class="admin-option-price"><div class="admin-option-price-head"><span>${esc(o.label||`اختيار ${n+1}`)}</span><button class="soft admin-price-eye" type="button" onclick="toggleOptionPrice(${i.id},${n})" aria-label="${o.priceVisible===false?'إظهار السعر للعميل':'إخفاء السعر عن العميل'}">${o.priceVisible===false?'🙈 مخفي':'👁 ظاهر'}</button></div><input class="admin-price-input" type="number" min="0" step="0.01" inputmode="decimal" data-price-id="${i.id}" data-price-index="${n}" value="${o.price??''}" placeholder="أدخل السعر" aria-label="سعر ${escAttr(o.label||`اختيار ${n+1}`)}"></div>`).join('')}<button class="primary admin-save-prices" type="button" onclick="saveOptionPrices(${i.id})">حفظ الأسعار</button></div></div><div class="controls"><button class="soft" onclick="visibility(${i.id})">${i.visible?'إخفاء':'إظهار'}</button><button class="soft" onclick="editItem(${i.id})">تعديل</button><button class="soft" onclick="deleteItem(${i.id})">حذف</button></div></div>`).join('');$('waSetting').value=cfg.wa;$('lowLimit').value=cfg.low;$('branch1').value=cfg.b1;$('phone1').value=cfg.p1;$('branch2').value=cfg.b2;$('phone2').value=cfg.p2;renderOrders()}
+async function renderAdmin(){if(!logged)return;$('loginBox').classList.add('hidden');$('adminPanel').classList.remove('hidden');let{data:all}=await db.from('menu_items').select('*').order('id');if(all)items=completeMenu(all.map(fromRow));let{data:os}=await db.from('orders').select('*').order('created_at',{ascending:false}).limit(100);orders=os||[];$('statItems').textContent=items.length;$('statOrders').textContent=orders.length;let q=$('adminSearch').value.toLowerCase();$('clearAdminItemFilter').classList.toggle('hidden',selectedAdminItemId===null);$('menuManagementList').innerHTML=items.filter(i=>(selectedAdminItemId===null||i.id===selectedAdminItemId)&&i.name.toLowerCase().includes(q)).map(i=>`<div class="menu-item-admin row"><div><button class="admin-item-title" type="button" onclick="showOnlyAdminItem(${i.id})">${esc(i.name)}</button><div class="muted">${esc(i.cat)} • ${i.visible?'ظاهر':'مخفي'}</div>${(!i.options||!i.options.length||i.options.every(o=>o.price==null))?`<div class="admin-base-price"><label for="basePrice${i.id}">سعر الصنف (ج.م)</label><input id="basePrice${i.id}" type="number" min="0" step="0.01" inputmode="decimal" value="${i.startPrice??''}" placeholder="أدخل السعر"><button class="soft" type="button" onclick="saveBasePrice(${i.id})">حفظ السعر</button></div>`:``}<div class="admin-image-tools">${i.imageUrl?`<img class="admin-thumb" src="${escAttr(i.imageUrl)}" alt="${escAttr(i.name)}">`:`<div class="admin-thumb" aria-hidden="true"></div>`}<button class="soft" type="button" onclick="document.getElementById('menuPhoto${i.id}').click()">اختيار/تغيير صورة</button><input id="menuPhoto${i.id}" type="file" accept="image/*" onchange="uploadMenuImage(${i.id},this)"/><button class="soft" type="button" onclick="toggleMenuImage(${i.id})">${i.imageVisible?'إخفاء الصورة':'إظهار الصورة'}</button></div><div class="admin-option-prices"><div class="muted" style="grid-column:1/-1;font-weight:bold">${i.options&&i.options.some(o=>o.price!=null)?'تعديل أسعار الصنف':'أضف سعر الصنف (ج.م)'}</div>${(i.options&&i.options.length?i.options:[{label:'عادي',price:null,priceVisible:true}]).map((o,n)=>`<div class="admin-option-price"><div class="admin-option-price-head"><span>${esc(o.label||`اختيار ${n+1}`)}</span><button class="soft admin-price-eye" type="button" onclick="toggleOptionPrice(${i.id},${n})" aria-label="${o.priceVisible===false?'إظهار السعر للعميل':'إخفاء السعر عن العميل'}">${o.priceVisible===false?'🙈 مخفي':'👁 ظاهر'}</button></div><input class="admin-price-input" type="number" min="0" step="0.01" inputmode="decimal" data-price-id="${i.id}" data-price-index="${n}" value="${o.price??''}" placeholder="أدخل السعر" aria-label="سعر ${escAttr(o.label||`اختيار ${n+1}`)}"></div>`).join('')}<button class="primary admin-save-prices" type="button" onclick="saveOptionPrices(${i.id})">حفظ الأسعار</button></div></div><div class="controls"><button class="soft" onclick="visibility(${i.id})">${i.visible?'إخفاء':'إظهار'}</button><button class="soft" onclick="editItem(${i.id})">تعديل</button><button class="soft" onclick="deleteItem(${i.id})">حذف</button></div></div>`).join('');$('waSetting').value=cfg.wa;$('branch1').value=cfg.b1;$('phone1').value=cfg.p1;$('branch2').value=cfg.b2;$('phone2').value=cfg.p2;renderOrders()}
 async function saveBasePrice(id){const i=items.find(x=>x.id===id);if(!i)return;const raw=$("basePrice"+id).value.trim(),price=raw===""?null:Number(raw);if(price!==null&&(!Number.isFinite(price)||price<0))return toast("اكتب سعراً صحيحاً");i.startPrice=price;if(!i.options?.length)i.options=[{label:"عادي",price,priceVisible:true}];else if(i.options.length===1&&i.options[0].price==null)i.options[0]={...i.options[0],label:i.options[0].label==="السعر يحدد"?"عادي":i.options[0].label,price};await saveProduct(i);toast("تم حفظ السعر")}function readAdminOptionPrices(id){const i=items.find(x=>x.id===id);if(!i)return null;const options=i.options?.length?i.options:[{label:'عادي',price:null,priceVisible:true}];document.querySelectorAll('[data-price-id="'+id+'"]').forEach(input=>{const n=Number(input.dataset.priceIndex),raw=input.value.trim();options[n]={...options[n],price:raw===''?null:Number(raw)};});i.options=options;return i}
 async function saveOptionPrices(id){const i=readAdminOptionPrices(id);if(!i)return;if(i.options.some(o=>o.price!==null&&(!Number.isFinite(o.price)||o.price<0)))return toast('اكتب سعراً صحيحاً لكل اختيار');if(i.options.length===1)i.startPrice=i.options[0].price;await saveProduct(i);toast('تم حفظ الأسعار')}
 async function toggleOptionPrice(id,index){const i=readAdminOptionPrices(id);if(!i)return;i.options[index].priceVisible=i.options[index].priceVisible===false;await saveProduct(i)}window.showOnlyAdminItem=id=>{selectedAdminItemId=id;$('adminSearch').value='';renderAdmin()};window.showAllAdminItems=()=>{selectedAdminItemId=null;renderAdmin()};async function saveProduct(i){let{error}=await db.from('menu_items').upsert(toRow(i));if(error)toast('تعذر الحفظ: '+error.message);else{await loadItems();await renderAdmin()}}async function visibility(id){let i=items.find(x=>x.id===id);i.visible=!i.visible;await saveProduct(i)}async function editItem(id){let i=items.find(x=>x.id===id),n=prompt('اسم الصنف',i.name);if(n===null)return;i.name=n;await saveProduct(i)}async function deleteItem(id){let i=items.find(x=>x.id===id);if(!i||!confirm('حذف الصنف «'+i.name+'» نهائياً؟'))return;let{error}=await db.from('menu_items').delete().eq('id',id);if(error)toast('تعذر الحذف: '+error.message);else{cart=cart.filter(x=>x.id!==id);await loadItems();renderCart();await renderAdmin();toast('تم حذف الصنف')}}
-document.querySelectorAll('[data-admin]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-admin]').forEach(x=>x.classList.toggle('active',x===b));$('inventory').classList.toggle('hidden',b.dataset.admin!=='inventory');$('settings').classList.toggle('hidden',b.dataset.admin!=='settings')});
+document.querySelectorAll('[data-admin]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-admin]').forEach(x=>x.classList.toggle('active',x===b));$('menuManagement').classList.toggle('hidden',b.dataset.admin!=='menuManagement');$('settings').classList.toggle('hidden',b.dataset.admin!=='settings')});
 $('adminLogout').addEventListener('click',async()=>{const button=$('adminLogout');button.disabled=true;try{const{error}=await db.auth.signOut({scope:'local'});if(error)throw error;logged=false;if(orderChannel){await db.removeChannel(orderChannel);orderChannel=null;}$('adminPanel').classList.add('hidden');$('loginBox').classList.remove('hidden');$('adminUser').value='';$('adminPass').value='';$('loginForm').reset();const adminTab=document.querySelector('[data-tab="admin"]');if(adminTab)adminTab.click();toast('تم تسجيل الخروج. أدخل بيانات الإدارة للدخول مرة أخرى');}catch(error){toast('تعذر تسجيل الخروج. حاول مرة أخرى');console.error('BAZEZ logout failed:',error);}finally{button.disabled=false;}});
 $('loginForm').onsubmit=async e=>{e.preventDefault();const{error}=await db.auth.signInWithPassword({email:$('adminUser').value,password:$('adminPass').value});if(error){toast('تعذر الدخول: تحقق من الحساب وكلمة المرور');return}const{data:isAdmin,error:roleError}=await db.rpc('is_bazez_admin');if(roleError||isAdmin!==true){await db.auth.signOut();logged=false;$('adminPanel').classList.add('hidden');$('loginBox').classList.remove('hidden');toast('هذا الحساب غير مصرح له بدخول الإدارة');return}logged=true;subscribeOrderNotifications();renderAdmin()};
-$('adminSearch').oninput=()=>renderAdmin();$('addItem').onclick=async()=>{let name=prompt('اسم الصنف الجديد');if(!name)return;let price=Number(prompt('السعر بالجنيه'));if(!price)return;let cat=prompt('القسم',category==='الكل'?'أصناف جديدة':category)||'أصناف جديدة';let item={id:Math.max(0,...items.map(i=>i.id))+1,cat,name,startPrice:price,ingredients:'',stock:10,visible:true,options:[{label:'عادي',price}]};let{error}=await db.from('menu_items').insert(toRow(item));if(error)toast('تعذرت الإضافة: '+error.message);else{await loadItems();await renderAdmin()}};
-$('settingsForm').onsubmit=async e=>{e.preventDefault();cfg={...cfg,wa:$('waSetting').value,low:Number($('lowLimit').value)||10,walletNumber:$('walletNumber').value.trim(),b1:$('branch1').value,p1:$('phone1').value,b2:$('branch2').value,p2:$('phone2').value};let{error}=await db.from('shop_settings').upsert({id:1,data:cfg});if(error)toast('تعذر حفظ الإعدادات');else{await loadSettings();toast('تم حفظ الإعدادات')}};
+$('adminSearch').oninput=()=>renderAdmin();$('addItem').onclick=async()=>{let name=prompt('اسم الصنف الجديد');if(!name)return;let price=Number(prompt('السعر بالجنيه'));if(!price)return;let cat=prompt('القسم',category==='الكل'?'أصناف جديدة':category)||'أصناف جديدة';let item={id:Math.max(0,...items.map(i=>i.id))+1,cat,name,startPrice:price,ingredients:'',visible:true,options:[{label:'عادي',price}]};let{error}=await db.from('menu_items').insert(toRow(item));if(error)toast('تعذرت الإضافة: '+error.message);else{await loadItems();await renderAdmin()}};
+$('settingsForm').onsubmit=async e=>{e.preventDefault();cfg={...cfg,wa:$('waSetting').value,walletNumber:$('walletNumber').value.trim(),b1:$('branch1').value,p1:$('phone1').value,b2:$('branch2').value,p2:$('phone2').value};let{error}=await db.from('shop_settings').upsert({id:1,data:cfg});if(error)toast('تعذر حفظ الإعدادات');else{await loadSettings();toast('تم حفظ الإعدادات')}};
 function updateWalletTransferNotice(){const notice=$('walletTransferNotice'),number=$('walletTransferNumber');if(!notice||!number)return;const selected=$('payment').value==='محفظة إلكترونية';notice.classList.toggle('hidden',!selected);number.textContent=cfg.walletNumber||'لم يتم تحديد رقم المحفظة بعد — يرجى التواصل مع الفرع قبل التحويل';}$('payment').onchange=updateWalletTransferNotice;$('payment').dispatchEvent(new Event('change'));
-$('orderType').onchange=()=>{const delivery=$('orderType').value==='توصيل';$('address').required=delivery;$('address').placeholder=delivery?'عنوان التوصيل (مطلوب)':'العنوان وملاحظات الطلب (اختياري)'};$('orderType').dispatchEvent(new Event('change'));$('orderForm').onsubmit=async e=>{e.preventDefault();if($('orderType').value==='توصيل'&&!$('address').value.trim()){$('address').focus();toast('اكتب عنوان التوصيل لإرسال الطلب');return}if(!cart.length)return toast('السلة فارغة');const selectedBranch=$('branch').value,branchPhone=selectedBranch===cfg.b1?cfg.p1:cfg.p2,whatsapp=normalizeWhatsapp(branchPhone);if(!whatsapp)return toast('أضف رقم كاشير الفرع من إعدادات الإدارة أولاً');let total=cart.reduce((s,a)=>s+a.price*a.qty,0),summary=cart.map(a=>`${items.find(i=>i.id===a.id).name} (${a.label}) × ${a.qty}`).join('، '),code='BZ'+Date.now().toString().slice(-6),o={code,customer:$('custName').value,phone:$('custPhone').value,branch:$('branch').value,order_type:$('orderType').value,payment:$('payment').value,address:$('address').value,summary,total,status:'جديد'};let{error}=await db.from('orders').insert(o);if(error){toast('تعذر تسجيل الطلب: '+error.message);return}let locals=JSON.parse(sessionStorage.getItem('bz-orders')||'[]');locals.unshift({...o,orderType:o.order_type});sessionStorage.setItem('bz-orders',JSON.stringify(locals));for(let a of cart){let it=items.find(x=>x.id===a.id);if(it)await db.from('menu_items').update({stock:Math.max(0,it.stock-a.qty)}).eq('id',it.id)}let msg=`طلب ${code}\nالاسم: ${o.customer}\nالهاتف: ${o.phone}\n${o.order_type} — ${o.branch}\nالدفع: ${o.payment}\nالعنوان: ${o.address}\n${summary}\nالإجمالي: ${total} ج.م`;window.open(`https://wa.me/${whatsapp}?text=${encodeURIComponent(msg)}`,'_blank');cart=[];await loadItems();renderCart();toast('تم تسجيل الطلب')};$('search').oninput=renderMenu;
+$('orderType').onchange=()=>{const delivery=$('orderType').value==='توصيل';$('address').required=delivery;$('address').placeholder=delivery?'عنوان التوصيل (مطلوب)':'العنوان وملاحظات الطلب (اختياري)'};$('orderType').dispatchEvent(new Event('change'));$('orderForm').onsubmit=async e=>{e.preventDefault();if($('orderType').value==='توصيل'&&!$('address').value.trim()){$('address').focus();toast('اكتب عنوان التوصيل لإرسال الطلب');return}if(!cart.length)return toast('السلة فارغة');const selectedBranch=$('branch').value,branchPhone=selectedBranch===cfg.b1?cfg.p1:cfg.p2,whatsapp=normalizeWhatsapp(branchPhone);if(!whatsapp)return toast('أضف رقم كاشير الفرع من إعدادات الإدارة أولاً');let total=cart.reduce((s,a)=>s+a.price*a.qty,0),summary=cart.map(a=>`${items.find(i=>i.id===a.id).name} (${a.label}) × ${a.qty}`).join('، '),code='BZ'+Date.now().toString().slice(-6),o={code,customer:$('custName').value,phone:$('custPhone').value,branch:$('branch').value,order_type:$('orderType').value,payment:$('payment').value,address:$('address').value,summary,total,status:'جديد'};let{error}=await db.from('orders').insert(o);if(error){toast('تعذر تسجيل الطلب: '+error.message);return}let locals=JSON.parse(sessionStorage.getItem('bz-orders')||'[]');locals.unshift({...o,orderType:o.order_type});sessionStorage.setItem('bz-orders',JSON.stringify(locals));let msg=`طلب ${code}\nالاسم: ${o.customer}\nالهاتف: ${o.phone}\n${o.order_type} — ${o.branch}\nالدفع: ${o.payment}\nالعنوان: ${o.address}\n${summary}\nالإجمالي: ${total} ج.م`;window.open(`https://wa.me/${whatsapp}?text=${encodeURIComponent(msg)}`,'_blank');cart=[];await loadItems();renderCart();toast('تم تسجيل الطلب')};$('search').oninput=renderMenu;
 db.auth.onAuthStateChange((_event,session)=>{if(!session){logged=false;if(orderChannel){db.removeChannel(orderChannel);orderChannel=null}$('adminPanel').classList.add('hidden');$('loginBox').classList.remove('hidden');return}setTimeout(async()=>{const{data:isAdmin,error}=await db.rpc('is_bazez_admin');if(error||isAdmin!==true){logged=false;await db.auth.signOut();$('adminPanel').classList.add('hidden');$('loginBox').classList.remove('hidden');return}logged=true;subscribeOrderNotifications();renderAdmin()},0)});(async()=>{await loadItems();await loadSettings();renderCart()})();
