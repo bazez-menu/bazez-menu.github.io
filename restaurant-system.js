@@ -204,7 +204,7 @@
     const {data,error}=await db.rpc('place_order',{p_order:payload,p_items:lines});
     if(error){if(waWindow)waWindow.close();toast('تعذر تسجيل الطلب: '+error.message);return;}
     const saved=Array.isArray(data)?data[0]:data;
-    if(!saved||!saved.code){toast('لم يصل تأكيد حفظ الطلب. راجع الإدارة قبل إعادة الطلب.');return;}
+    if(!saved||!saved.code||!Number.isFinite(Number(saved.total))||Number(saved.total)<0||typeof saved.summary!=='string'){if(waWindow)waWindow.close();toast('لم يصل تأكيد موثوق من الخادم. لم يتم تفريغ السلة؛ راجع الإدارة قبل إعادة المحاولة.');console.error('BAZEZ place_order returned an incomplete confirmation');return;}
     const local=JSON.parse(localStorage.getItem('bz-orders')||'[]');local.unshift({code:saved.code,branch:saved.branch,order_type:payload.order_type,summary:saved.summary,total:saved.total,status:saved.status,created_at:saved.created_at,customer:'طلبك'});localStorage.setItem('bz-orders',JSON.stringify(local.slice(0,30)));
     const msg='طلب '+saved.code+'\nالاسم: '+payload.customer+'\nالهاتف: '+payload.phone+'\n'+payload.order_type+' — '+payload.branch+'\nالدفع: '+payload.payment+'\nالعنوان: '+payload.address+'\n'+saved.summary+'\nالإجمالي: '+saved.total+' ج.م';
     if(waWindow)waWindow.location='https://wa.me/'+whatsapp+'?text='+encodeURIComponent(msg);cart=[];await loadItems();renderCart();toast('تم تسجيل الطلب: '+saved.code);
